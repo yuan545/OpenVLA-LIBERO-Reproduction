@@ -1,0 +1,3521 @@
+Task suite: libero_10
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=1--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 1
+# successes: 0 (0.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=2--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 2
+# successes: 1 (50.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=3--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 3
+# successes: 2 (66.7%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=4--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 4
+# successes: 3 (75.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=5--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 5
+# successes: 3 (60.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=6--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 6
+# successes: 4 (66.7%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=7--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 7
+# successes: 4 (57.1%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=8--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 8
+# successes: 5 (62.5%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=9--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 9
+# successes: 6 (66.7%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=10--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 10
+# successes: 7 (70.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=11--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 11
+# successes: 8 (72.7%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=12--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 12
+# successes: 9 (75.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=13--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 13
+# successes: 10 (76.9%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=14--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 14
+# successes: 11 (78.6%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=15--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 15
+# successes: 12 (80.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=16--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 16
+# successes: 12 (75.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=17--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 17
+# successes: 13 (76.5%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=18--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 18
+# successes: 13 (72.2%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=19--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 19
+# successes: 13 (68.4%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=20--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 20
+# successes: 14 (70.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=21--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 21
+# successes: 14 (66.7%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=22--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 22
+# successes: 15 (68.2%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=23--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 23
+# successes: 15 (65.2%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=24--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 24
+# successes: 16 (66.7%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=25--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 25
+# successes: 16 (64.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=26--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 26
+# successes: 17 (65.4%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=27--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 27
+# successes: 18 (66.7%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=28--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 28
+# successes: 18 (64.3%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=29--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 29
+# successes: 18 (62.1%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=30--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 30
+# successes: 18 (60.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=31--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 31
+# successes: 19 (61.3%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=32--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 32
+# successes: 20 (62.5%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=33--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 33
+# successes: 20 (60.6%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=34--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 34
+# successes: 21 (61.8%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=35--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 35
+# successes: 22 (62.9%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=36--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 36
+# successes: 22 (61.1%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=37--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 37
+# successes: 22 (59.5%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=38--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 38
+# successes: 23 (60.5%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=39--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 39
+# successes: 24 (61.5%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=40--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 40
+# successes: 25 (62.5%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=41--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 41
+# successes: 26 (63.4%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=42--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 42
+# successes: 27 (64.3%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=43--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 43
+# successes: 27 (62.8%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=44--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 44
+# successes: 28 (63.6%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=45--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 45
+# successes: 29 (64.4%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=46--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 46
+# successes: 29 (63.0%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=47--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 47
+# successes: 30 (63.8%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=48--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 48
+# successes: 31 (64.6%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=49--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: True
+# episodes completed so far: 49
+# successes: 32 (65.3%)
+
+Task: put both the alphabet soup and the tomato sauce in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=50--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4
+Success: False
+# episodes completed so far: 50
+# successes: 32 (64.0%)
+Current task success rate: 0.64
+Current total success rate: 0.64
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=51--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 51
+# successes: 33 (64.7%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=52--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 52
+# successes: 33 (63.5%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=53--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 53
+# successes: 34 (64.2%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=54--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 54
+# successes: 35 (64.8%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=55--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 55
+# successes: 36 (65.5%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=56--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 56
+# successes: 37 (66.1%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=57--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 57
+# successes: 37 (64.9%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=58--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 58
+# successes: 38 (65.5%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=59--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 59
+# successes: 39 (66.1%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=60--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 60
+# successes: 40 (66.7%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=61--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 61
+# successes: 41 (67.2%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=62--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 62
+# successes: 42 (67.7%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=63--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 63
+# successes: 43 (68.3%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=64--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 64
+# successes: 44 (68.8%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=65--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 65
+# successes: 45 (69.2%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=66--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 66
+# successes: 46 (69.7%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=67--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 67
+# successes: 47 (70.1%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=68--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 68
+# successes: 47 (69.1%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=69--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 69
+# successes: 48 (69.6%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=70--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 70
+# successes: 49 (70.0%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=71--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 71
+# successes: 50 (70.4%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=72--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 72
+# successes: 51 (70.8%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=73--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 73
+# successes: 51 (69.9%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=74--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 74
+# successes: 52 (70.3%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=75--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 75
+# successes: 53 (70.7%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=76--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 76
+# successes: 54 (71.1%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=77--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 77
+# successes: 55 (71.4%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=78--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 78
+# successes: 56 (71.8%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=79--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 79
+# successes: 57 (72.2%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=80--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 80
+# successes: 58 (72.5%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=81--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 81
+# successes: 59 (72.8%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=82--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 82
+# successes: 60 (73.2%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=83--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 83
+# successes: 60 (72.3%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=84--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 84
+# successes: 61 (72.6%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=85--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 85
+# successes: 61 (71.8%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=86--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 86
+# successes: 62 (72.1%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=87--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 87
+# successes: 63 (72.4%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=88--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 88
+# successes: 64 (72.7%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=89--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 89
+# successes: 65 (73.0%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=90--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 90
+# successes: 66 (73.3%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=91--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 91
+# successes: 67 (73.6%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=92--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 92
+# successes: 67 (72.8%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=93--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 93
+# successes: 68 (73.1%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=94--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 94
+# successes: 68 (72.3%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=95--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 95
+# successes: 69 (72.6%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=96--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: False
+# episodes completed so far: 96
+# successes: 69 (71.9%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=97--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 97
+# successes: 70 (72.2%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=98--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 98
+# successes: 71 (72.4%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=99--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 99
+# successes: 72 (72.7%)
+
+Task: put both the cream cheese box and the butter in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=100--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4
+Success: True
+# episodes completed so far: 100
+# successes: 73 (73.0%)
+Current task success rate: 0.82
+Current total success rate: 0.73
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=101--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 101
+# successes: 74 (73.3%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=102--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 102
+# successes: 75 (73.5%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=103--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 103
+# successes: 76 (73.8%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=104--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 104
+# successes: 76 (73.1%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=105--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 105
+# successes: 77 (73.3%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=106--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 106
+# successes: 78 (73.6%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=107--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 107
+# successes: 79 (73.8%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=108--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 108
+# successes: 79 (73.1%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=109--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 109
+# successes: 80 (73.4%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=110--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 110
+# successes: 80 (72.7%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=111--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 111
+# successes: 81 (73.0%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=112--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 112
+# successes: 82 (73.2%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=113--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 113
+# successes: 82 (72.6%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=114--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 114
+# successes: 83 (72.8%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=115--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 115
+# successes: 84 (73.0%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=116--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 116
+# successes: 85 (73.3%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=117--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 117
+# successes: 86 (73.5%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=118--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 118
+# successes: 87 (73.7%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=119--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 119
+# successes: 88 (73.9%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=120--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 120
+# successes: 88 (73.3%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=121--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 121
+# successes: 89 (73.6%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=122--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 122
+# successes: 90 (73.8%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=123--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 123
+# successes: 91 (74.0%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=124--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 124
+# successes: 91 (73.4%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=125--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 125
+# successes: 92 (73.6%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=126--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 126
+# successes: 93 (73.8%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=127--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 127
+# successes: 94 (74.0%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=128--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 128
+# successes: 94 (73.4%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=129--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 129
+# successes: 95 (73.6%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=130--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 130
+# successes: 96 (73.8%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=131--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 131
+# successes: 97 (74.0%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=132--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 132
+# successes: 97 (73.5%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=133--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 133
+# successes: 98 (73.7%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=134--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 134
+# successes: 98 (73.1%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=135--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 135
+# successes: 98 (72.6%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=136--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 136
+# successes: 99 (72.8%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=137--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 137
+# successes: 100 (73.0%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=138--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 138
+# successes: 101 (73.2%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=139--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 139
+# successes: 101 (72.7%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=140--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 140
+# successes: 102 (72.9%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=141--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 141
+# successes: 102 (72.3%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=142--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 142
+# successes: 103 (72.5%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=143--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 143
+# successes: 104 (72.7%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=144--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 144
+# successes: 104 (72.2%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=145--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 145
+# successes: 104 (71.7%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=146--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 146
+# successes: 105 (71.9%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=147--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 147
+# successes: 106 (72.1%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=148--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 148
+# successes: 106 (71.6%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=149--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: False
+# episodes completed so far: 149
+# successes: 106 (71.1%)
+
+Task: turn on the stove and put the moka pot on it
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=150--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4
+Success: True
+# episodes completed so far: 150
+# successes: 107 (71.3%)
+Current task success rate: 0.68
+Current total success rate: 0.7133333333333334
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=151--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 151
+# successes: 107 (70.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=152--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 152
+# successes: 108 (71.1%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=153--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 153
+# successes: 108 (70.6%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=154--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 154
+# successes: 108 (70.1%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=155--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 155
+# successes: 109 (70.3%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=156--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 156
+# successes: 109 (69.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=157--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 157
+# successes: 109 (69.4%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=158--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 158
+# successes: 110 (69.6%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=159--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 159
+# successes: 110 (69.2%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=160--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 160
+# successes: 111 (69.4%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=161--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 161
+# successes: 111 (68.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=162--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 162
+# successes: 111 (68.5%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=163--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 163
+# successes: 112 (68.7%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=164--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 164
+# successes: 113 (68.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=165--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 165
+# successes: 113 (68.5%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=166--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 166
+# successes: 114 (68.7%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=167--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 167
+# successes: 114 (68.3%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=168--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 168
+# successes: 114 (67.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=169--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 169
+# successes: 114 (67.5%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=170--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 170
+# successes: 114 (67.1%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=171--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 171
+# successes: 114 (66.7%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=172--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 172
+# successes: 114 (66.3%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=173--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 173
+# successes: 114 (65.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=174--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 174
+# successes: 114 (65.5%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=175--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 175
+# successes: 115 (65.7%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=176--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 176
+# successes: 116 (65.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=177--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 177
+# successes: 116 (65.5%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=178--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 178
+# successes: 116 (65.2%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=179--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 179
+# successes: 116 (64.8%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=180--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 180
+# successes: 116 (64.4%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=181--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 181
+# successes: 116 (64.1%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=182--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 182
+# successes: 117 (64.3%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=183--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 183
+# successes: 117 (63.9%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=184--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 184
+# successes: 117 (63.6%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=185--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 185
+# successes: 118 (63.8%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=186--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 186
+# successes: 119 (64.0%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=187--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 187
+# successes: 119 (63.6%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=188--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 188
+# successes: 120 (63.8%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=189--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 189
+# successes: 120 (63.5%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=190--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 190
+# successes: 121 (63.7%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=191--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 191
+# successes: 121 (63.4%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=192--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 192
+# successes: 122 (63.5%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=193--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 193
+# successes: 123 (63.7%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=194--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 194
+# successes: 123 (63.4%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=195--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 195
+# successes: 123 (63.1%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=196--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 196
+# successes: 123 (62.8%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=197--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 197
+# successes: 123 (62.4%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=198--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: False
+# episodes completed so far: 198
+# successes: 123 (62.1%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=199--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 199
+# successes: 124 (62.3%)
+
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=200--success=True--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4
+Success: True
+# episodes completed so far: 200
+# successes: 125 (62.5%)
+Current task success rate: 0.36
+Current total success rate: 0.625
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=201--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 201
+# successes: 126 (62.7%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=202--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 202
+# successes: 126 (62.4%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=203--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 203
+# successes: 127 (62.6%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=204--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 204
+# successes: 127 (62.3%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=205--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 205
+# successes: 127 (62.0%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=206--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 206
+# successes: 128 (62.1%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=207--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 207
+# successes: 128 (61.8%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=208--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 208
+# successes: 128 (61.5%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=209--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 209
+# successes: 129 (61.7%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=210--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 210
+# successes: 130 (61.9%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=211--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 211
+# successes: 131 (62.1%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=212--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 212
+# successes: 132 (62.3%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=213--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 213
+# successes: 133 (62.4%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=214--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 214
+# successes: 134 (62.6%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=215--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 215
+# successes: 135 (62.8%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=216--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 216
+# successes: 135 (62.5%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=217--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 217
+# successes: 135 (62.2%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=218--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 218
+# successes: 135 (61.9%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=219--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 219
+# successes: 136 (62.1%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=220--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 220
+# successes: 137 (62.3%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=221--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 221
+# successes: 138 (62.4%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=222--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 222
+# successes: 138 (62.2%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=223--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 223
+# successes: 138 (61.9%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=224--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 224
+# successes: 139 (62.1%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=225--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 225
+# successes: 139 (61.8%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=226--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 226
+# successes: 139 (61.5%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=227--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 227
+# successes: 140 (61.7%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=228--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 228
+# successes: 140 (61.4%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=229--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 229
+# successes: 141 (61.6%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=230--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 230
+# successes: 141 (61.3%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=231--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 231
+# successes: 142 (61.5%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=232--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 232
+# successes: 143 (61.6%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=233--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 233
+# successes: 144 (61.8%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=234--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 234
+# successes: 145 (62.0%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=235--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 235
+# successes: 146 (62.1%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=236--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 236
+# successes: 146 (61.9%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=237--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 237
+# successes: 147 (62.0%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=238--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 238
+# successes: 148 (62.2%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=239--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 239
+# successes: 149 (62.3%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=240--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 240
+# successes: 149 (62.1%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=241--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 241
+# successes: 150 (62.2%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=242--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 242
+# successes: 150 (62.0%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=243--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 243
+# successes: 150 (61.7%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=244--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 244
+# successes: 151 (61.9%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=245--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 245
+# successes: 152 (62.0%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=246--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 246
+# successes: 152 (61.8%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=247--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 247
+# successes: 152 (61.5%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=248--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 248
+# successes: 152 (61.3%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=249--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: False
+# episodes completed so far: 249
+# successes: 152 (61.0%)
+
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=250--success=True--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4
+Success: True
+# episodes completed so far: 250
+# successes: 153 (61.2%)
+Current task success rate: 0.56
+Current total success rate: 0.612
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=251--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 251
+# successes: 154 (61.4%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=252--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 252
+# successes: 155 (61.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=253--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 253
+# successes: 156 (61.7%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=254--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 254
+# successes: 157 (61.8%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=255--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 255
+# successes: 158 (62.0%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=256--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 256
+# successes: 159 (62.1%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=257--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 257
+# successes: 160 (62.3%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=258--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 258
+# successes: 161 (62.4%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=259--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 259
+# successes: 162 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=260--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 260
+# successes: 163 (62.7%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=261--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 261
+# successes: 163 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=262--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 262
+# successes: 164 (62.6%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=263--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 263
+# successes: 164 (62.4%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=264--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 264
+# successes: 165 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=265--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 265
+# successes: 166 (62.6%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=266--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 266
+# successes: 166 (62.4%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=267--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 267
+# successes: 167 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=268--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 268
+# successes: 168 (62.7%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=269--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 269
+# successes: 168 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=270--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 270
+# successes: 169 (62.6%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=271--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 271
+# successes: 169 (62.4%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=272--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 272
+# successes: 170 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=273--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 273
+# successes: 171 (62.6%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=274--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 274
+# successes: 172 (62.8%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=275--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 275
+# successes: 172 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=276--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 276
+# successes: 173 (62.7%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=277--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 277
+# successes: 173 (62.5%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=278--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 278
+# successes: 174 (62.6%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=279--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 279
+# successes: 175 (62.7%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=280--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 280
+# successes: 176 (62.9%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=281--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 281
+# successes: 177 (63.0%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=282--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 282
+# successes: 178 (63.1%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=283--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 283
+# successes: 179 (63.3%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=284--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 284
+# successes: 179 (63.0%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=285--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 285
+# successes: 180 (63.2%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=286--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 286
+# successes: 180 (62.9%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=287--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 287
+# successes: 180 (62.7%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=288--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 288
+# successes: 181 (62.8%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=289--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 289
+# successes: 182 (63.0%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=290--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 290
+# successes: 182 (62.8%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=291--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 291
+# successes: 183 (62.9%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=292--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 292
+# successes: 183 (62.7%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=293--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 293
+# successes: 184 (62.8%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=294--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 294
+# successes: 185 (62.9%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=295--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 295
+# successes: 186 (63.1%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=296--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 296
+# successes: 186 (62.8%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=297--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 297
+# successes: 187 (63.0%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=298--success=False--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: False
+# episodes completed so far: 298
+# successes: 187 (62.8%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=299--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 299
+# successes: 188 (62.9%)
+
+Task: pick up the book and place it in the back compartment of the caddy
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=300--success=True--task=pick_up_the_book_and_place_it_in_the_back_compartm.mp4
+Success: True
+# episodes completed so far: 300
+# successes: 189 (63.0%)
+Current task success rate: 0.72
+Current total success rate: 0.63
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=301--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 301
+# successes: 189 (62.8%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=302--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 302
+# successes: 189 (62.6%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=303--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 303
+# successes: 190 (62.7%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=304--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 304
+# successes: 191 (62.8%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=305--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 305
+# successes: 191 (62.6%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=306--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 306
+# successes: 192 (62.7%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=307--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 307
+# successes: 193 (62.9%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=308--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 308
+# successes: 194 (63.0%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=309--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 309
+# successes: 195 (63.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=310--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 310
+# successes: 195 (62.9%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=311--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 311
+# successes: 195 (62.7%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=312--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 312
+# successes: 195 (62.5%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=313--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 313
+# successes: 196 (62.6%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=314--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 314
+# successes: 196 (62.4%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=315--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 315
+# successes: 196 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=316--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 316
+# successes: 197 (62.3%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=317--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 317
+# successes: 198 (62.5%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=318--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 318
+# successes: 199 (62.6%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=319--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 319
+# successes: 200 (62.7%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=320--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 320
+# successes: 201 (62.8%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=321--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 321
+# successes: 201 (62.6%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=322--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 322
+# successes: 201 (62.4%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=323--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 323
+# successes: 202 (62.5%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=324--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 324
+# successes: 202 (62.3%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=325--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 325
+# successes: 203 (62.5%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=326--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 326
+# successes: 204 (62.6%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=327--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 327
+# successes: 204 (62.4%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=328--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 328
+# successes: 204 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=329--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 329
+# successes: 205 (62.3%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=330--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 330
+# successes: 205 (62.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=331--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 331
+# successes: 206 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=332--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 332
+# successes: 207 (62.3%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=333--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 333
+# successes: 207 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=334--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 334
+# successes: 208 (62.3%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=335--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 335
+# successes: 208 (62.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=336--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 336
+# successes: 208 (61.9%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=337--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 337
+# successes: 209 (62.0%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=338--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 338
+# successes: 210 (62.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=339--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 339
+# successes: 211 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=340--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 340
+# successes: 211 (62.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=341--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 341
+# successes: 212 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=342--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 342
+# successes: 212 (62.0%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=343--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 343
+# successes: 213 (62.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=344--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 344
+# successes: 214 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=345--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 345
+# successes: 215 (62.3%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=346--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 346
+# successes: 215 (62.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=347--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 347
+# successes: 215 (62.0%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=348--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 348
+# successes: 216 (62.1%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=349--success=True--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: True
+# episodes completed so far: 349
+# successes: 217 (62.2%)
+
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=350--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4
+Success: False
+# episodes completed so far: 350
+# successes: 217 (62.0%)
+Current task success rate: 0.56
+Current total success rate: 0.62
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=351--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 351
+# successes: 218 (62.1%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=352--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 352
+# successes: 218 (61.9%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=353--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 353
+# successes: 219 (62.0%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=354--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 354
+# successes: 220 (62.1%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=355--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 355
+# successes: 220 (62.0%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=356--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 356
+# successes: 220 (61.8%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=357--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 357
+# successes: 220 (61.6%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=358--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 358
+# successes: 221 (61.7%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=359--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 359
+# successes: 221 (61.6%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=360--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 360
+# successes: 222 (61.7%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=361--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 361
+# successes: 223 (61.8%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=362--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 362
+# successes: 224 (61.9%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=363--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 363
+# successes: 225 (62.0%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=364--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 364
+# successes: 225 (61.8%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=365--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 365
+# successes: 226 (61.9%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=366--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 366
+# successes: 227 (62.0%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=367--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 367
+# successes: 228 (62.1%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=368--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 368
+# successes: 228 (62.0%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=369--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 369
+# successes: 229 (62.1%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=370--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 370
+# successes: 230 (62.2%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=371--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 371
+# successes: 231 (62.3%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=372--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 372
+# successes: 232 (62.4%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=373--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 373
+# successes: 232 (62.2%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=374--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 374
+# successes: 233 (62.3%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=375--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 375
+# successes: 234 (62.4%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=376--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 376
+# successes: 235 (62.5%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=377--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 377
+# successes: 235 (62.3%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=378--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 378
+# successes: 235 (62.2%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=379--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 379
+# successes: 236 (62.3%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=380--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 380
+# successes: 236 (62.1%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=381--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 381
+# successes: 237 (62.2%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=382--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 382
+# successes: 238 (62.3%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=383--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 383
+# successes: 239 (62.4%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=384--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 384
+# successes: 239 (62.2%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=385--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 385
+# successes: 239 (62.1%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=386--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 386
+# successes: 240 (62.2%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=387--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 387
+# successes: 241 (62.3%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=388--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 388
+# successes: 242 (62.4%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=389--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 389
+# successes: 243 (62.5%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=390--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 390
+# successes: 244 (62.6%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=391--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 391
+# successes: 245 (62.7%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=392--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 392
+# successes: 246 (62.8%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=393--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 393
+# successes: 247 (62.8%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=394--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 394
+# successes: 247 (62.7%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=395--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 395
+# successes: 248 (62.8%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=396--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 396
+# successes: 249 (62.9%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=397--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 397
+# successes: 250 (63.0%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=398--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: False
+# episodes completed so far: 398
+# successes: 250 (62.8%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=399--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 399
+# successes: 251 (62.9%)
+
+Task: put both the alphabet soup and the cream cheese box in the basket
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=400--success=True--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4
+Success: True
+# episodes completed so far: 400
+# successes: 252 (63.0%)
+Current task success rate: 0.7
+Current total success rate: 0.63
+
+Task: put both moka pots on the stove
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=401--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 401
+# successes: 253 (63.1%)
+
+Task: put both moka pots on the stove
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=402--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 402
+# successes: 253 (62.9%)
+
+Task: put both moka pots on the stove
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=403--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 403
+# successes: 253 (62.8%)
+
+Task: put both moka pots on the stove
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=404--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 404
+# successes: 253 (62.6%)
+
+Task: put both moka pots on the stove
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=405--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 405
+# successes: 253 (62.5%)
+
+Task: put both moka pots on the stove
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=406--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 406
+# successes: 254 (62.6%)
+
+Task: put both moka pots on the stove
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=407--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 407
+# successes: 254 (62.4%)
+
+Task: put both moka pots on the stove
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=408--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 408
+# successes: 255 (62.5%)
+
+Task: put both moka pots on the stove
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=409--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 409
+# successes: 256 (62.6%)
+
+Task: put both moka pots on the stove
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=410--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 410
+# successes: 256 (62.4%)
+
+Task: put both moka pots on the stove
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=411--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 411
+# successes: 257 (62.5%)
+
+Task: put both moka pots on the stove
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=412--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 412
+# successes: 258 (62.6%)
+
+Task: put both moka pots on the stove
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=413--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 413
+# successes: 258 (62.5%)
+
+Task: put both moka pots on the stove
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=414--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 414
+# successes: 258 (62.3%)
+
+Task: put both moka pots on the stove
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=415--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 415
+# successes: 259 (62.4%)
+
+Task: put both moka pots on the stove
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=416--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 416
+# successes: 259 (62.3%)
+
+Task: put both moka pots on the stove
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=417--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 417
+# successes: 260 (62.4%)
+
+Task: put both moka pots on the stove
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=418--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 418
+# successes: 261 (62.4%)
+
+Task: put both moka pots on the stove
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=419--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 419
+# successes: 261 (62.3%)
+
+Task: put both moka pots on the stove
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=420--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 420
+# successes: 262 (62.4%)
+
+Task: put both moka pots on the stove
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=421--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 421
+# successes: 263 (62.5%)
+
+Task: put both moka pots on the stove
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=422--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 422
+# successes: 263 (62.3%)
+
+Task: put both moka pots on the stove
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=423--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 423
+# successes: 264 (62.4%)
+
+Task: put both moka pots on the stove
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=424--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 424
+# successes: 264 (62.3%)
+
+Task: put both moka pots on the stove
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=425--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 425
+# successes: 264 (62.1%)
+
+Task: put both moka pots on the stove
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=426--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 426
+# successes: 264 (62.0%)
+
+Task: put both moka pots on the stove
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=427--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 427
+# successes: 265 (62.1%)
+
+Task: put both moka pots on the stove
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=428--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 428
+# successes: 265 (61.9%)
+
+Task: put both moka pots on the stove
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=429--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 429
+# successes: 265 (61.8%)
+
+Task: put both moka pots on the stove
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=430--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 430
+# successes: 265 (61.6%)
+
+Task: put both moka pots on the stove
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=431--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 431
+# successes: 266 (61.7%)
+
+Task: put both moka pots on the stove
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=432--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 432
+# successes: 267 (61.8%)
+
+Task: put both moka pots on the stove
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=433--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 433
+# successes: 267 (61.7%)
+
+Task: put both moka pots on the stove
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=434--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 434
+# successes: 267 (61.5%)
+
+Task: put both moka pots on the stove
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=435--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 435
+# successes: 267 (61.4%)
+
+Task: put both moka pots on the stove
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=436--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 436
+# successes: 267 (61.2%)
+
+Task: put both moka pots on the stove
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=437--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 437
+# successes: 268 (61.3%)
+
+Task: put both moka pots on the stove
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=438--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 438
+# successes: 268 (61.2%)
+
+Task: put both moka pots on the stove
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=439--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 439
+# successes: 268 (61.0%)
+
+Task: put both moka pots on the stove
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=440--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 440
+# successes: 268 (60.9%)
+
+Task: put both moka pots on the stove
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=441--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 441
+# successes: 268 (60.8%)
+
+Task: put both moka pots on the stove
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=442--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 442
+# successes: 268 (60.6%)
+
+Task: put both moka pots on the stove
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=443--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 443
+# successes: 268 (60.5%)
+
+Task: put both moka pots on the stove
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=444--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 444
+# successes: 269 (60.6%)
+
+Task: put both moka pots on the stove
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=445--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 445
+# successes: 269 (60.4%)
+
+Task: put both moka pots on the stove
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=446--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 446
+# successes: 270 (60.5%)
+
+Task: put both moka pots on the stove
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=447--success=True--task=put_both_moka_pots_on_the_stove.mp4
+Success: True
+# episodes completed so far: 447
+# successes: 271 (60.6%)
+
+Task: put both moka pots on the stove
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=448--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 448
+# successes: 271 (60.5%)
+
+Task: put both moka pots on the stove
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=449--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 449
+# successes: 271 (60.4%)
+
+Task: put both moka pots on the stove
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=450--success=False--task=put_both_moka_pots_on_the_stove.mp4
+Success: False
+# episodes completed so far: 450
+# successes: 271 (60.2%)
+Current task success rate: 0.38
+Current total success rate: 0.6022222222222222
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 1...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=451--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 451
+# successes: 272 (60.3%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 2...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=452--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 452
+# successes: 273 (60.4%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 3...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=453--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 453
+# successes: 274 (60.5%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 4...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=454--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 454
+# successes: 274 (60.4%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 5...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=455--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 455
+# successes: 274 (60.2%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 6...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=456--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 456
+# successes: 275 (60.3%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 7...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=457--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 457
+# successes: 276 (60.4%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 8...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=458--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 458
+# successes: 276 (60.3%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 9...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=459--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 459
+# successes: 277 (60.3%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 10...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=460--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 460
+# successes: 278 (60.4%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 11...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=461--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 461
+# successes: 279 (60.5%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 12...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=462--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 462
+# successes: 279 (60.4%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 13...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=463--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 463
+# successes: 280 (60.5%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 14...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=464--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 464
+# successes: 280 (60.3%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 15...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=465--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 465
+# successes: 280 (60.2%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 16...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=466--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 466
+# successes: 280 (60.1%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 17...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=467--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 467
+# successes: 281 (60.2%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 18...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=468--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 468
+# successes: 281 (60.0%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 19...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=469--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 469
+# successes: 281 (59.9%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 20...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=470--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 470
+# successes: 281 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 21...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=471--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 471
+# successes: 281 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 22...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=472--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 472
+# successes: 282 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 23...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=473--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 473
+# successes: 283 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 24...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=474--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 474
+# successes: 284 (59.9%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 25...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=475--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 475
+# successes: 284 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 26...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=476--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 476
+# successes: 284 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 27...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=477--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 477
+# successes: 284 (59.5%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 28...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=478--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 478
+# successes: 285 (59.6%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 29...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=479--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 479
+# successes: 286 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 30...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=480--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 480
+# successes: 287 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 31...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=481--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 481
+# successes: 287 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 32...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=482--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 482
+# successes: 287 (59.5%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 33...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=483--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 483
+# successes: 288 (59.6%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 34...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=484--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 484
+# successes: 289 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 35...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=485--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 485
+# successes: 290 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 36...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=486--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 486
+# successes: 291 (59.9%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 37...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=487--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 487
+# successes: 292 (60.0%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 38...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=488--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 488
+# successes: 293 (60.0%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 39...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=489--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 489
+# successes: 293 (59.9%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 40...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=490--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 490
+# successes: 293 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 41...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=491--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 491
+# successes: 294 (59.9%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 42...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=492--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 492
+# successes: 295 (60.0%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 43...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=493--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 493
+# successes: 296 (60.0%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 44...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=494--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 494
+# successes: 296 (59.9%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 45...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=495--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 495
+# successes: 296 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 46...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=496--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 496
+# successes: 296 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 47...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=497--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 497
+# successes: 297 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 48...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=498--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 498
+# successes: 298 (59.8%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 49...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=499--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: False
+# episodes completed so far: 499
+# successes: 298 (59.7%)
+
+Task: put the yellow and white mug in the microwave and close it
+Starting episode 50...
+Saved rollout MP4 at path ./rollouts/2026_05_11/2026_05_11-15_32_52--episode=500--success=True--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4
+Success: True
+# episodes completed so far: 500
+# successes: 299 (59.8%)
+Current task success rate: 0.56
+Current total success rate: 0.598

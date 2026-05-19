@@ -19,6 +19,12 @@ Usage:
 
 import os
 import sys
+
+# 修复accelerate与numpy 1.26+的兼容性问题（完全不改动系统包，仅临时补丁）
+import numpy as np
+if hasattr(np, '_core') and not hasattr(np._core, 'multiarray'):
+    np._core.multiarray = np.core.multiarray
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Optional, Union
@@ -28,7 +34,7 @@ import numpy as np
 import tqdm
 from libero.libero import benchmark
 
-import wandb
+# import wandb  # 移到use_wandb条件判断里延迟导入，避免依赖问题
 
 # Append current directory so that interpreter can find experiments.robot
 sys.path.append("../..")
@@ -127,6 +133,7 @@ def eval_libero(cfg: GenerateConfig) -> None:
 
     # Initialize Weights & Biases logging as well
     if cfg.use_wandb:
+        import wandb
         wandb.init(
             entity=cfg.wandb_entity,
             project=cfg.wandb_project,
